@@ -4,6 +4,6 @@ from dataclasses import dataclass
 class Analysis:
     agent_name: str
     initial_analysis: str
-    strenghts: list[str]
+    strengths: list[str]
     weakpoints: list[str]
     questions: list[str]
